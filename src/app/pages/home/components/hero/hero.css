@@ -1,0 +1,68 @@
+main {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.actions {
+  max-width: 300px;
+}
+.actions .btn {
+  flex: 1;
+  display: block;
+}
+.demoBtn {
+  border: 2px solid var(--maroon);
+  color: var(--maroon);
+  transition: 0.3s;
+}
+.demoBtn:hover {
+  background-color: var(--maroon);
+  color: white;
+}
+
+.background-blobs {
+  z-index: -1;
+}
+
+.blob {
+  width: 18rem;
+  height: 18rem;
+  opacity: 0.15;
+  filter: blur(100px);
+  mix-blend-mode: multiply;
+  animation: pulse 6s infinite ease-in-out;
+}
+
+.blob-1 {
+  top: 5rem;
+  left: 2.5rem;
+  background-color: #ff6b9d;
+}
+
+.blob-2 {
+  top: 10rem;
+  right: 2.5rem;
+  background-color: #8b1538;
+  animation-delay: 1s;
+}
+
+.blob-3 {
+  bottom: 5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #b91c50;
+  animation-delay: 2s;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.1;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.2;
+  }
+}

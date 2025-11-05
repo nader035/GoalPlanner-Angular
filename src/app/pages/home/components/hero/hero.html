@@ -1,0 +1,26 @@
+<main class="pt-0">
+  <div class="background-blobs position-absolute top-0 start-0 w-100 h-100 overflow-hidden">
+    <div class="blob blob-1 position-absolute rounded-circle"></div>
+    <div class="blob blob-2 position-absolute rounded-circle"></div>
+    <div class="blob blob-3 position-absolute rounded-circle"></div>
+  </div>
+  <div class="row w-100 align-items-center justify-content-center">
+    <div class="col-md-6 mb-4">
+      <div class="hero-content text-center text-md-start d-flex flex-column">
+        <h4>Track. Focus. Achieve.</h4>
+        <p class="text-black-50 mt-3">
+          Your smart goal tracker that helps you stay consistent and accomplish more every day.
+        </p>
+        <div class="actions d-flex gap-3 mt-5 flex-column flex-sm-row m-auto m-md-0 mt-md-5">
+          <button class="btn special-btn">Start Tracking</button>
+          <button class="btn d-flex gap-2 align-items-center justify-content-center demoBtn">
+            <i class="bi bi-play fs-4"></i> <span>Try Demo</span>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6 mb-4">
+      <app-progress-circle [target]="100" [duration]="4000" [delay]="2000"></app-progress-circle>
+    </div>
+  </div>
+</main>

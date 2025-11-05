@@ -1,0 +1,36 @@
+/* ⚪ الحالة العادية */
+.task-card {
+  transition: all 0.3s ease;
+}
+
+/* ✅ حالة المهمة المكتملة */
+.task-completed .task-card {
+  background-color: #f3f3f3;
+  border-color: #d1e7dd;
+  opacity: 0.8;
+}
+
+.task-completed .task-title,
+.task-completed .task-desc {
+  text-decoration: line-through;
+  color: #6c757d !important;
+}
+
+.task-completed .bi-check-circle-fill {
+  color: #28a745 !important;
+}
+
+/* عند المرور */
+.task-card:hover {
+  transform: translateY(-2px);
+}
+
+/* تأثير hover على زر الحذف */
+.hover-danger:hover {
+  color: #dc3545 !important;
+}
+.completeBtn:focus {
+  box-shadow: none !important;
+  outline: none !important;
+  border: none;
+}

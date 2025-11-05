@@ -1,0 +1,36 @@
+<div class="row">
+  @for (step of steps; track $index) {
+  <div class="col-md-4 mb-4" data-aos="fade-up">
+    <div
+      class="card border-0 shadow h-100 position-relative"
+      style="border-radius: 20px; transition: transform 0.3s"
+      onmouseover="this.style.transform='translateY(-5px)'"
+      onmouseout="this.style.transform='translateY(0)'"
+    >
+      <div class="card-body text-center text-md-start position-relative p-4">
+        <!-- Icon -->
+        <div
+          class="icon mx-auto mx-md-0 mb-4 d-flex align-items-center justify-content-center rounded-4"
+        >
+          <i [class]="step.icon"></i>
+          <!-- Number Badge -->
+          <div
+            class="number-badge position-absolute top-0 end-0 translate-middle bg-white border border-danger rounded-circle d-flex align-items-center justify-content-center"
+          >
+            {{ $index + 1 }}
+          </div>
+        </div>
+
+        <!-- Content -->
+        <h5 class="fw-bold text-dark mb-2">{{ step.title }}</h5>
+        <p class="text-muted">
+          {{ step.description }}
+        </p>
+
+        <!-- Decorative Line -->
+        <div class="decorative-line w-100 mx-auto mt-4 rounded-pill"></div>
+      </div>
+    </div>
+  </div>
+  }
+</div>

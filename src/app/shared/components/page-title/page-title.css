@@ -1,0 +1,3 @@
+:host ::ng-deep h4 {
+  color: var(--maroon);
+}

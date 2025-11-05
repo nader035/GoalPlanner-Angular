@@ -1,0 +1,83 @@
+<app-page-container>
+  <div class="login-card container d-flex justify-content-center align-items-center min-vh-100">
+    <div class="card shadow-lg border-0 rounded-4 overflow-hidden position-relative p-4 p-md-5">
+      <div class="gradient-bar position-absolute top-0 start-0 w-100"></div>
+
+      <div class="text-center mb-4">
+        <div class="icon-wrapper mx-auto mb-3">
+          <i class="bi bi-box-arrow-in-right text-white fs-3"></i>
+          <div class="glow"></div>
+        </div>
+        <h3 class="fw-bold gradient-text">Welcome Back</h3>
+        <p class="text-muted">Sign in to continue your productivity journey</p>
+      </div>
+
+      <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+        <div class="mb-3">
+          <label for="email" class="form-label fw-medium text-secondary">Email</label>
+          <div class="position-relative">
+            <i
+              class="bi bi-envelope position-absolute top-50 start-0 translate-middle-y ms-3 text-muted"
+            ></i>
+            <input
+              id="email"
+              type="email"
+              placeholder="your@email.com"
+              class="form-control ps-5 py-2 rounded-3"
+              formControlName="email"
+            />
+          </div>
+        </div>
+
+        <div class="mb-2">
+          <label for="password" class="form-label fw-medium text-secondary">Password</label>
+          <div class="position-relative">
+            <i
+              class="bi bi-lock position-absolute top-50 start-0 translate-middle-y ms-3 text-muted"
+            ></i>
+            <input
+              id="password"
+              type="password"
+              placeholder="Enter your password"
+              class="form-control ps-5 py-2 rounded-3"
+              formControlName="password"
+            />
+          </div>
+        </div>
+
+        @if (errorMessage) {
+        <div class="text-danger small mb-2" role="alert">
+          {{ errorMessage }}
+        </div>
+        }
+
+        <button
+          type="submit"
+          class="btn btn-gradient w-100 py-2 fw-semibold mt-3"
+          [disabled]="loginFormIsInvalid"
+        >
+          @if(isLoading){
+          <span
+            class="spinner-border spinner-border-sm me-2"
+            role="status"
+            aria-hidden="true"
+          ></span>
+          <span>Login...</span>
+          }@else {
+          <span> <i class="bi bi-box-arrow-in-right me-2"></i>Sign In</span>
+
+          }
+        </button>
+      </form>
+
+      <div class="text-center mt-4">
+        <p class="text-muted">
+          Don't have an account?
+          <button class="btn btn-link p-0 gradient-text fw-semibold border-0" routerLink="/signup">
+            Sign Up
+          </button>
+        </p>
+      </div>
+    </div>
+  </div>
+</app-page-container>

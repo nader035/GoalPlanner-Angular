@@ -1,0 +1,110 @@
+/* الكرت الأساسي */
+.login-card .card {
+  max-width: 420px;
+  background-color: #fff;
+  box-shadow: 0 20px 60px rgba(139, 21, 56, 0.15);
+}
+
+/* البار الملون فوق */
+.gradient-bar {
+  height: 4px;
+  background: linear-gradient(90deg, #8b1538, #b91c50, #ff6b9d);
+}
+
+/* الأيقونة الدائرية */
+.icon-wrapper {
+  width: 70px;
+  height: 70px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #8b1538, #b91c50);
+  box-shadow: 0 8px 25px rgba(139, 21, 56, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.icon-wrapper .glow {
+  position: absolute;
+  inset: 0;
+  border-radius: 16px;
+  background: radial-gradient(circle, rgba(255, 107, 157, 0.5) 0%, transparent 70%);
+}
+
+/* النص المتدرج */
+.gradient-text {
+  background: linear-gradient(135deg, #1a1a1a, #8b1538);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.btn-gradient:hover {
+  box-shadow: 0 4px 20px rgba(185, 28, 80, 0.4);
+}
+
+/* تحسين للفورم */
+.form-control:focus {
+  border-color: #8b1538;
+  box-shadow: 0 0 0 0.2rem rgba(139, 21, 56, 0.2);
+}
+/* الزر الأساسي */
+.btn-gradient {
+  background: linear-gradient(135deg, #8b1538 0%, #b91c50 100%);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(139, 21, 56, 0.3);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* عند المرور عليه */
+.btn-gradient:hover {
+  box-shadow: 0 6px 20px rgba(185, 28, 80, 0.4);
+  transform: translateY(-1px);
+}
+
+/* أثناء الضغط */
+.btn-gradient:active {
+  transform: translateY(1px);
+  box-shadow: 0 2px 8px rgba(139, 21, 56, 0.25);
+}
+
+/* لما يكون في حالة تحميل */
+.btn-gradient:disabled,
+.btn-gradient[disabled] {
+  opacity: 0.75;
+  cursor: not-allowed;
+}
+
+/* الـ spinner الصغير */
+.spinner-border {
+  width: 1rem;
+  height: 1rem;
+  border-width: 2px;
+  color: #fff;
+  vertical-align: middle;
+}
+
+/* تأثير خفيف للحروف */
+.btn-gradient span {
+  font-size: 15px;
+  letter-spacing: 0.3px;
+}
+
+/* لو عايز لمعة بتتحرك على الزر */
+.btn-gradient::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(120deg, rgba(255, 255, 255, 0.3), transparent);
+  transition: 0.5s;
+}
+
+.btn-gradient:hover::after {
+  left: 100%;
+}

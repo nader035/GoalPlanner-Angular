@@ -1,0 +1,119 @@
+<app-page-container class="">
+  <div
+    class="signup-card container d-flex justify-content-center align-items-center min-vh-100 pt-5"
+  >
+    <div class="card shadow-lg border-0 rounded-4 overflow-hidden position-relative p-4 p-md-5">
+      <div class="gradient-bar position-absolute top-0 start-0 w-100"></div>
+
+      <div class="text-center mb-4">
+        <div class="icon-wrapper mx-auto mb-3">
+          <i class="bi bi-person-plus text-white fs-3"></i>
+          <div class="glow"></div>
+        </div>
+        <h3 class="fw-bold gradient-text">Create Account</h3>
+        <p class="text-muted">Start your productivity journey today</p>
+      </div>
+
+      <form (ngSubmit)="onSubmit()" [formGroup]="userForm">
+        <div class="mb-3">
+          <label for="name" class="form-label fw-medium text-secondary">Name</label>
+          <div class="position-relative">
+            <i
+              class="bi bi-person position-absolute top-50 start-0 translate-middle-y ms-3 text-muted"
+            ></i>
+            <input
+              id="name"
+              type="text"
+              placeholder="Nader Mohamed"
+              class="form-control ps-5 py-2 rounded-3"
+              formControlName="name"
+            />
+          </div>
+          @if (nameIsInvalid) {
+          <div class="text-danger small mt-1">Please enter a valid name</div>
+          }
+        </div>
+
+        <div class="mb-3">
+          <label for="email" class="form-label fw-medium text-secondary">Email</label>
+          <div class="position-relative">
+            <i
+              class="bi bi-envelope position-absolute top-50 start-0 translate-middle-y ms-3 text-muted"
+            ></i>
+            <input
+              id="email"
+              type="email"
+              placeholder="your@email.com"
+              class="form-control ps-5 py-2 rounded-3"
+              formControlName="email"
+            />
+          </div>
+          @if (emailIsInvalid) {
+          <div class="text-danger small mt-1">Please enter a valid email address</div>
+          } @else if (emailExists) {
+          <div class="text-danger small mt-1">Email already exists</div>
+          }
+        </div>
+
+        <div formGroupName="passwords">
+          <div class="mb-3">
+            <label for="password" class="form-label fw-medium text-secondary">Password</label>
+            <input
+              id="password"
+              type="password"
+              class="form-control"
+              formControlName="password"
+              placeholder="Enter password"
+            />
+            @if (passwordIsInvalid) {
+            <div class="text-danger small mt-1">Password must be at least 6 characters</div>
+            }
+          </div>
+
+          <div class="mb-3">
+            <label for="confirmPassword" class="form-label fw-medium text-secondary"
+              >Confirm Password</label
+            >
+            <input
+              id="confirmPassword"
+              type="password"
+              class="form-control"
+              formControlName="confirmPassword"
+              placeholder="Confirm password"
+            />
+            @if(passwordsIsInvalid ){
+            <div class="text-danger small mt-1">Passwords do not match</div>
+            }
+          </div>
+        </div>
+
+        <button
+          type="submit"
+          [disabled]="userFormIsInvalid"
+          class="btn btn-gradient w-100 py-2 fw-semibold"
+        >
+          @if(isLoading){
+          <span
+            class="spinner-border spinner-border-sm me-2"
+            role="status"
+            aria-hidden="true"
+          ></span>
+          <span>Creating Account...</span>
+          }@else {
+          <span> <i class="bi bi-check-circle-fill me-2"></i>Create Account</span>
+
+          }
+        </button>
+      </form>
+
+      <div class="text-center mt-4">
+        <p class="text-muted">
+          Already have an account?
+          <button class="btn btn-link p-0 gradient-text fw-semibold border-0" routerLink="/login">
+            Login
+          </button>
+        </p>
+      </div>
+    </div>
+  </div>
+</app-page-container>

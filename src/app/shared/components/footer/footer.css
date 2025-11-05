@@ -1,0 +1,84 @@
+/* الخلفية العامة */
+.custom-footer {
+  background: linear-gradient(135deg, rgb(26, 26, 26) 0%, rgb(139, 21, 56) 100%);
+}
+
+@keyframes moveCircle {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.4);
+  }
+}
+
+/* اللوجو */
+.footer-logo {
+  color: white;
+  filter: drop-shadow(rgba(255, 107, 157, 0.5) 0px 0px 20px);
+}
+
+/* العناوين */
+.footer-heading {
+  color: white;
+  margin-bottom: 1rem;
+}
+
+/* الروابط */
+.footer-link {
+  color: #aaa;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 0.5rem;
+  transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+  color: white;
+}
+
+/* input */
+.footer-input {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: white;
+}
+
+.footer-input::placeholder {
+  color: #aaa;
+}
+
+.footer-input:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(255, 107, 157, 0.5);
+}
+
+/* الفاصل */
+.footer-divider {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 107, 157, 0.5) 50%,
+    transparent 100%
+  );
+  opacity: 0.7;
+}
+
+/* الأيقونات */
+.footer-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.footer-icon:hover {
+  background-color: rgba(255, 255, 255, 0.25);
+}

@@ -1,0 +1,29 @@
+:host ::ng-deep h4 {
+  font-weight: 700;
+  color: #8b1538;
+  margin-bottom: 0.5rem;
+}
+
+.icon {
+  width: 70px;
+  height: 70px;
+  background: linear-gradient(135deg, var(--maroon) 0%, #b91c50 100%);
+  box-shadow: 0 8px 20px rgba(139, 21, 56, 0.3);
+  color: white;
+  position: relative;
+}
+.icon i {
+  font-size: 28px;
+}
+.number-badge {
+  width: 28px;
+  height: 28px;
+  color: var(--maroon);
+  font-weight: 600;
+  font-size: 14px;
+}
+.decorative-line {
+  width: 80%;
+  height: 4px;
+  background: linear-gradient(90deg, var(--maroon) 0%, #b91c50 50%, transparent 100%);
+}

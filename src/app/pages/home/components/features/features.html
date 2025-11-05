@@ -1,0 +1,35 @@
+<div class="row">
+  @for (feature of features; track $index) {
+  <div class="col-md-6 col-lg-3 mb-4" data-aos="fade-up">
+    <div
+      class="feature-card position-relative p-4 rounded-4 bg-white border h-100 text-center text-md-start overflow-hidden d-flex flex-column justify-content-between"
+    >
+      <div class="feature-body">
+        <!-- Icon -->
+        <div
+          class="icon-box mx-auto mx-md-0 mb-3 d-flex align-items-center justify-content-center rounded-3"
+        >
+          <i class="{{ feature.icon }} fs-3 text-white"></i>
+        </div>
+
+        <!-- Title -->
+        <h5 class="fw-bold mb-2 text-dark">{{ feature.title }}</h5>
+
+        <!-- Description -->
+        <p class="text-muted">
+          {{ feature.description }}
+        </p>
+      </div>
+
+      <!-- Learn more -->
+      <div
+        class="learn-more mt-3 d-flex justify-content-center justify-content-md-start align-items-center gap-2 text-decoration-none text-maroon"
+      >
+        <span>Learn more</span>
+        <i class="bi bi-arrow-right"></i>
+      </div>
+    </div>
+  </div>
+
+  }
+</div>

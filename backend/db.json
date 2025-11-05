@@ -1,0 +1,500 @@
+{
+  "users": [
+    {
+      "id": "0305",
+      "email": "nader@n.a",
+      "password": "0305",
+      "fullName": "Nader Mohamed"
+    },
+    {
+      "id": "c515",
+      "name": "nader0305",
+      "email": "nader@gmail.com",
+      "passwords": {
+        "password": "123456",
+        "confirmPassword": "123456"
+      }
+    },
+    {
+      "id": "f24f",
+      "name": "test",
+      "email": "test@example.com",
+      "passwords": {
+        "password": "123456",
+        "confirmPassword": "123456"
+      }
+    },
+    {
+      "id": "4d77",
+      "name": "nader333",
+      "email": "test@gmail.com",
+      "passwords": {
+        "password": "123456",
+        "confirmPassword": "123456"
+      }
+    },
+    {
+      "id": "5d76",
+      "name": "nader0305",
+      "email": "test2@example.com",
+      "passwords": {
+        "password": "123456",
+        "confirmPassword": "123456"
+      }
+    },
+    {
+      "id": "ce24",
+      "name": "naderTest",
+      "email": "test35@example.com",
+      "passwords": {
+        "password": "123456",
+        "confirmPassword": "123456"
+      }
+    }
+  ],
+  "tasks": [
+    {
+      "id": "6c285932-7def-469c-998c-55552cc35a81",
+      "taskName": "naderTest",
+      "description": "dasdasd",
+      "priority": "medium",
+      "frequency": "once",
+      "startDate": "2025-10-18",
+      "dueDate": "2025-10-31",
+      "category": "study",
+      "status": "done",
+      "isCompleted": true,
+      "createdDate": "2025-10-18T01:09:35.454Z",
+      "userId": "ce24"
+    },
+    {
+      "id": "660464fc-197b-4027-aab4-45091e7bdfca",
+      "taskName": "testNader",
+      "description": "as'dl;sda'dsa",
+      "priority": "high",
+      "frequency": "weekly",
+      "startDate": "2025-10-18",
+      "dueDate": "2025-10-29",
+      "category": "work",
+      "status": "pending",
+      "isCompleted": false,
+      "createdDate": "2025-10-18T01:09:58.932Z",
+      "userId": "ce24"
+    },
+    {
+      "id": "dd5ccc78-bf25-40c4-acf3-77a84fbffa87",
+      "taskName": "aasdasd",
+      "description": "a;slkd;a",
+      "priority": "medium",
+      "frequency": "once",
+      "startDate": "2025-10-18",
+      "dueDate": "2025-10-30",
+      "category": "study",
+      "status": "pending",
+      "isCompleted": false,
+      "createdDate": "2025-10-18T01:10:43.863Z",
+      "userId": "ce24"
+    }
+  ],
+  "goals": [
+    {
+      "goalName": "string",
+      "description": "string",
+      "startDate": "2025-10-16T20:29:36.900Z",
+      "endDate": "2025-10-16T20:29:36.900Z",
+      "isAchieved": false,
+      "userId": "5483",
+      "milestones": [
+        {
+          "milestoneId": 0,
+          "milestoneName": "string",
+          "description": "string",
+          "targetDate": "2025-10-16T20:29:36.900Z",
+          "isCompleted": false
+        }
+      ]
+    }
+  ],
+  "reminders": [
+    {
+      "title": "string",
+      "description": "string",
+      "reminderDateTime": "2025-10-16T20:29:36.900Z",
+      "isAcknowledged": false,
+      "userId": "5483"
+    }
+  ],
+  "dashboard": [
+    {
+      "id": "7813e3ed-7566-4be2-883d-b704884374f0",
+      "userId": "c515",
+      "totalTasks": 1,
+      "completedTasks": 0,
+      "activeGoals": 0,
+      "inProgressGoals": 0,
+      "totalReminders": 0,
+      "upcomingReminders": 0,
+      "completionRate": "0%"
+    },
+    {
+      "id": "0dc6178f-86cc-486d-b008-df9eda94fcb3",
+      "userId": "f24f",
+      "totalTasks": 0,
+      "completedTasks": 0,
+      "activeGoals": 0,
+      "inProgressGoals": 0,
+      "totalReminders": 0,
+      "upcomingReminders": 0,
+      "completionRate": "0%"
+    },
+    {
+      "id": "41953061-fd1c-43f6-89ab-4911e015ac23",
+      "userId": "4d77",
+      "totalTasks": 0,
+      "completedTasks": 0,
+      "activeGoals": 0,
+      "inProgressGoals": 0,
+      "totalReminders": 0,
+      "upcomingReminders": 0,
+      "completionRate": "0%"
+    },
+    {
+      "id": "13126a16-48e3-47a2-aa2c-14206f36d46c",
+      "userId": "5d76",
+      "totalTasks": 2,
+      "completedTasks": 1,
+      "activeGoals": 0,
+      "inProgressGoals": 0,
+      "totalReminders": 0,
+      "upcomingReminders": 0,
+      "completionRate": "50%"
+    },
+    {
+      "id": "6e62c02e-eda2-4bb2-9af0-126f1c8cb119",
+      "userId": "ce24",
+      "totalTasks": 3,
+      "completedTasks": 1,
+      "activeGoals": 0,
+      "inProgressGoals": 0,
+      "totalReminders": 0,
+      "upcomingReminders": 0,
+      "completionRate": "33%"
+    }
+  ],
+  "complete": [
+    {
+      "taskId": "0",
+      "completionDate": "2025-10-16T20:29:36.900Z"
+    }
+  ],
+  "recent-activity": [
+    {
+      "id": "d1f5177d-c212-4ad1-8c3a-f3df8e3c56ab",
+      "activityType": "update",
+      "activityDescription": "UPDATE request on tasks",
+      "activityDate": "2025-10-17T23:35:57.854Z",
+      "userId": "c515"
+    },
+    {
+      "id": "c719933e-670f-49b4-a11e-a2ea6c6de77c",
+      "activityType": "update",
+      "activityDescription": "UPDATE request on tasks",
+      "activityDate": "2025-10-17T23:36:06.255Z",
+      "userId": "c515"
+    },
+    {
+      "id": "7edc38b8-7136-42ae-9da5-28d74a9e6cbc",
+      "activityType": "update",
+      "activityDescription": "UPDATE request on tasks",
+      "activityDate": "2025-10-17T23:37:21.591Z",
+      "userId": "c515"
+    },
+    {
+      "id": "35eaaa2d-fadf-42ba-9b21-061a4026e6b2",
+      "activityType": "update",
+      "activityDescription": "UPDATE request on tasks",
+      "activityDate": "2025-10-17T23:41:42.251Z",
+      "userId": "c515"
+    },
+    {
+      "id": "88e0e485-2ea6-46d6-b1a3-a2ca072807c6",
+      "activityType": "update",
+      "activityDescription": "UPDATE request on tasks",
+      "activityDate": "2025-10-17T23:42:07.765Z",
+      "userId": "c515"
+    },
+    {
+      "id": "049559eb-a7a4-4da8-afcd-328aea012f25",
+      "activityType": "delete",
+      "activityDescription": "DELETE request on tasks",
+      "activityDate": "2025-10-18T00:00:13.079Z",
+      "userId": "c515"
+    },
+    {
+      "id": "f05344cb-e465-4e28-be83-cf356bf31432",
+      "activityType": "update",
+      "activityDescription": "UPDATE request on tasks",
+      "activityDate": "2025-10-18T00:01:09.388Z",
+      "userId": "c515"
+    },
+    {
+      "id": "51041b64-6668-4356-8588-782322ba3551",
+      "activityType": "update",
+      "activityDescription": "UPDATE request on tasks",
+      "activityDate": "2025-10-18T00:01:17.110Z",
+      "userId": "c515"
+    },
+    {
+      "id": "fa65e141-5d21-4649-bbb5-72123443c1bc",
+      "activityType": "update",
+      "activityDescription": "UPDATE request on tasks",
+      "activityDate": "2025-10-18T00:04:03.767Z",
+      "userId": "c515"
+    },
+    {
+      "id": "045aed78-9520-4d5b-9494-be2e4030af5f",
+      "activityType": "update",
+      "activityDescription": "UPDATE request on tasks",
+      "activityDate": "2025-10-18T00:04:04.873Z",
+      "userId": "c515"
+    },
+    {
+      "id": "5a6fe9ee-4b12-4ddc-9898-aae250b53701",
+      "activityType": "update",
+      "activityDescription": "UPDATE request on tasks",
+      "activityDate": "2025-10-18T00:04:05.452Z",
+      "userId": "c515"
+    },
+    {
+      "id": "54510fed-7d5a-47a6-917e-ba3c8650e951",
+      "activityType": "update",
+      "activityDescription": "UPDATE request on tasks",
+      "activityDate": "2025-10-18T00:04:59.083Z",
+      "userId": "c515"
+    },
+    {
+      "id": "6ee47ca1-c968-4dea-9767-9e7ccbe4a2c7",
+      "activityType": "update",
+      "activityDescription": "UPDATE request on tasks",
+      "activityDate": "2025-10-18T00:04:59.860Z",
+      "userId": "c515"
+    },
+    {
+      "id": "a90a972c-1d38-4054-a7ec-f770c3a68621",
+      "activityType": "update",
+      "activityDescription": "UPDATE request on tasks",
+      "activityDate": "2025-10-18T00:05:00.459Z",
+      "userId": "c515"
+    },
+    {
+      "id": "2f788460-e29b-44c0-91cc-eeb7eadad677",
+      "activityType": "update",
+      "activityDescription": "UPDATE request on tasks",
+      "activityDate": "2025-10-18T00:05:01.003Z",
+      "userId": "c515"
+    },
+    {
+      "id": "f38078e0-378e-4723-9689-be1b4b001593",
+      "activityType": "update",
+      "activityDescription": "UPDATE request on tasks",
+      "activityDate": "2025-10-18T00:05:02.808Z",
+      "userId": "c515"
+    },
+    {
+      "id": "50ba3fce-629f-4689-83a3-c38944d0fcba",
+      "activityType": "update",
+      "activityDescription": "UPDATE request on tasks",
+      "activityDate": "2025-10-18T00:05:03.840Z",
+      "userId": "c515"
+    },
+    {
+      "id": "13ff231f-f6f7-46f1-9b47-156a9330fbe9",
+      "activityType": "update",
+      "activityDescription": "UPDATE request on tasks",
+      "activityDate": "2025-10-18T00:05:04.901Z",
+      "userId": "c515"
+    },
+    {
+      "id": "778ac865-9df5-4a89-9b42-95f266b7c7fb",
+      "activityType": "update",
+      "activityDescription": "UPDATE request on tasks",
+      "activityDate": "2025-10-18T00:05:05.416Z",
+      "userId": "c515"
+    },
+    {
+      "id": "33a0c69b-98d4-42d8-ad62-0313d6c5d08a",
+      "activityType": "update",
+      "activityDescription": "UPDATE request on tasks",
+      "activityDate": "2025-10-18T00:05:06.389Z",
+      "userId": "c515"
+    },
+    {
+      "id": "d59d9dcc-89c4-47cb-ad52-7228aebb973e",
+      "activityType": "update",
+      "activityDescription": "UPDATE request on tasks",
+      "activityDate": "2025-10-18T00:06:01.715Z",
+      "userId": "c515"
+    },
+    {
+      "id": "300fcd55-a0bb-4a01-bb76-b7e18b4ee649",
+      "activityType": "update",
+      "activityDescription": "UPDATE request on tasks",
+      "activityDate": "2025-10-18T00:06:02.411Z",
+      "userId": "c515"
+    },
+    {
+      "id": "be09a40c-22f2-40da-b236-f7baa813a267",
+      "activityType": "update",
+      "activityDescription": "UPDATE request on tasks",
+      "activityDate": "2025-10-18T00:06:10.285Z",
+      "userId": "c515"
+    },
+    {
+      "id": "73d9bef5-9550-4693-bc43-984d8819b5d7",
+      "activityType": "update",
+      "activityDescription": "UPDATE request on tasks",
+      "activityDate": "2025-10-18T00:06:23.772Z",
+      "userId": "c515"
+    },
+    {
+      "id": "6648d5e1-50f7-44b0-930e-56c194d5726f",
+      "activityType": "update",
+      "activityDescription": "UPDATE request on tasks",
+      "activityDate": "2025-10-18T00:06:25.170Z",
+      "userId": "c515"
+    },
+    {
+      "id": "ac164214-87fa-41ba-9b73-699bcbdc3135",
+      "activityType": "update",
+      "activityDescription": "UPDATE request on tasks",
+      "activityDate": "2025-10-18T00:06:25.835Z",
+      "userId": "c515"
+    },
+    {
+      "id": "9d9a289c-873c-49a3-b428-8a282813a740",
+      "activityType": "update",
+      "activityDescription": "UPDATE request on tasks",
+      "activityDate": "2025-10-18T00:22:23.581Z",
+      "userId": "c515"
+    },
+    {
+      "id": "7336c6a0-e086-41c7-9d66-183ac1d26e43",
+      "activityType": "update",
+      "activityDescription": "UPDATE request on tasks",
+      "activityDate": "2025-10-18T00:22:24.707Z",
+      "userId": "c515"
+    },
+    {
+      "id": "42169d37-d890-4105-986c-5b14b626357e",
+      "activityType": "update",
+      "activityDescription": "UPDATE request on tasks",
+      "activityDate": "2025-10-18T00:22:27.980Z",
+      "userId": "c515"
+    },
+    {
+      "id": "1714cb0e-64c3-4b6d-afa3-af6496545435",
+      "activityType": "create",
+      "activityDescription": "CREATE request on tasks",
+      "activityDate": "2025-10-18T00:22:47.333Z",
+      "userId": "c515"
+    },
+    {
+      "id": "20ce1b04-6916-4e0d-9d23-4956d5824b6a",
+      "activityType": "update",
+      "activityDescription": "UPDATE request on tasks",
+      "activityDate": "2025-10-18T00:22:53.035Z",
+      "userId": "c515"
+    },
+    {
+      "id": "8cbc4633-b892-45ad-9afc-ed4bc7f2c2f9",
+      "activityType": "delete",
+      "activityDescription": "DELETE request on tasks",
+      "activityDate": "2025-10-18T00:23:07.966Z",
+      "userId": "c515"
+    },
+    {
+      "id": "3df2ec6c-171f-4e7f-80dd-0dca7125c47a",
+      "activityType": "delete",
+      "activityDescription": "DELETE request on tasks",
+      "activityDate": "2025-10-18T00:23:10.164Z",
+      "userId": "c515"
+    },
+    {
+      "id": "ebe68d5d-08b4-4be7-9e70-1457fd2f2537",
+      "activityType": "update",
+      "activityDescription": "UPDATE request on tasks",
+      "activityDate": "2025-10-18T00:58:29.734Z",
+      "userId": "5d76"
+    },
+    {
+      "id": "a4b4357b-c19c-4756-b8f0-763578171444",
+      "activityType": "update",
+      "activityDescription": "UPDATE request on tasks",
+      "activityDate": "2025-10-18T00:58:30.681Z",
+      "userId": "5d76"
+    },
+    {
+      "id": "5595f23d-13be-4a85-97bb-960f0cf2c6f5",
+      "activityType": "delete",
+      "activityDescription": "DELETE request on tasks",
+      "activityDate": "2025-10-18T00:58:34.408Z",
+      "userId": "5d76"
+    },
+    {
+      "id": "55f2443a-fe05-41f3-8a38-bd6308fcf19c",
+      "activityType": "create",
+      "activityDescription": "CREATE request on tasks",
+      "activityDate": "2025-10-18T00:58:50.674Z",
+      "userId": "5d76"
+    },
+    {
+      "id": "130d5fcf-f8a6-4a48-b6d0-913c20111901",
+      "activityType": "update",
+      "activityDescription": "UPDATE request on tasks",
+      "activityDate": "2025-10-18T00:58:59.218Z",
+      "userId": "5d76"
+    },
+    {
+      "id": "f835e9dd-8387-415a-bc2f-f92d9fc55936",
+      "activityType": "create",
+      "activityDescription": "CREATE request on tasks",
+      "activityDate": "2025-10-18T00:59:25.950Z",
+      "userId": "5d76"
+    },
+    {
+      "id": "6e0df2f1-8b0e-4227-b63e-07813a6bd601",
+      "activityType": "delete",
+      "activityDescription": "DELETE request on tasks",
+      "activityDate": "2025-10-18T01:09:16.498Z",
+      "userId": "ce24"
+    },
+    {
+      "id": "2d42a1b4-dbc5-4b28-b342-5bb62afc70e1",
+      "activityType": "delete",
+      "activityDescription": "DELETE request on tasks",
+      "activityDate": "2025-10-18T01:09:17.119Z",
+      "userId": "ce24"
+    },
+    {
+      "id": "a6295887-2271-4338-8ed5-7804f18db943",
+      "activityType": "create",
+      "activityDescription": "CREATE request on tasks",
+      "activityDate": "2025-10-18T01:09:35.468Z",
+      "userId": "ce24"
+    },
+    {
+      "id": "9ffdfdea-fd33-4c6f-a089-0e1aca39ffa2",
+      "activityType": "create",
+      "activityDescription": "CREATE request on tasks",
+      "activityDate": "2025-10-18T01:09:58.941Z",
+      "userId": "ce24"
+    },
+    {
+      "id": "51ee7d9d-f997-40e0-889e-0533cb88b27f",
+      "activityType": "create",
+      "activityDescription": "CREATE request on tasks",
+      "activityDate": "2025-10-18T01:10:43.878Z",
+      "userId": "ce24"
+    }
+  ]
+}

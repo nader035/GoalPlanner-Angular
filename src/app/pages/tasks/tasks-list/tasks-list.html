@@ -1,0 +1,33 @@
+<div class="card shadow-sm border-0 bg-white bg-opacity-75 backdrop-blur rounded-3 p-4 mb-4">
+  <div class="row g-3 align-items-center">
+    <!-- 🔍 Search -->
+    <div class="col-md-6 position-relative">
+      <i
+        class="bi bi-search position-absolute top-50 start-0 translate-middle-y ms-3 text-secondary"
+      ></i>
+      <input
+        type="text"
+        class="form-control ps-5 py-2"
+        placeholder="Search tasks..."
+        id="searchTasks"
+        [(ngModel)]="searchTerm"
+      />
+    </div>
+
+    <!-- 🔘 Filter Buttons -->
+    <div class="col-md-6 d-flex justify-content-md-end gap-2">
+      <button class="btn btn-primary-gradient" (click)="onChangeTasksFilter('all')">All</button>
+      <button class="btn btn-outline-secondary" (click)="onChangeTasksFilter('active')">
+        Active
+      </button>
+      <button class="btn btn-outline-secondary" (click)="onChangeTasksFilter('completed')">
+        Completed
+      </button>
+    </div>
+
+    @for (task of filteredTasks(); track $index) {
+    <app-task-item [task]="task"></app-task-item>
+
+    }
+  </div>
+</div>

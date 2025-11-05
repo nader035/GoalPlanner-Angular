@@ -1,0 +1,43 @@
+<div [@fadeScale] class="d-flex justify-content-center align-items-center">
+  <svg viewBox="0 0 200 200" style="max-width: 450px">
+    <!-- الخلفية -->
+    <circle cx="100" cy="100" r="80" fill="none" stroke="#f3f4f6" stroke-width="12"></circle>
+
+    <!-- الدائرة المتدرجة -->
+    <circle
+      cx="100"
+      cy="100"
+      r="80"
+      fill="none"
+      stroke="url(#gradient)"
+      stroke-width="12"
+      stroke-linecap="round"
+      [attr.stroke-dasharray]="circumference"
+      [attr.stroke-dashoffset]="strokeDashoffset"
+      transform="rotate(-90 100 100)"
+      style="
+        filter: drop-shadow(0 0 10px rgba(255, 107, 157, 0.6));
+        transition: stroke-dashoffset 0.1s linear;
+      "
+    ></circle>
+
+    <defs>
+      <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#8B1538" />
+        <stop offset="100%" stop-color="#FF6B9D" />
+      </linearGradient>
+    </defs>
+
+    <!-- النص -->
+    <text
+      x="100"
+      y="105"
+      text-anchor="middle"
+      dominant-baseline="middle"
+      fill="#8B1538"
+      style="font-size: 2rem; font-weight: 600"
+    >
+      {{ progress }}%
+    </text>
+  </svg>
+</div>

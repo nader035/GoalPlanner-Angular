@@ -1,0 +1,63 @@
+<div class="row">
+  @for (testimonial of testimonials; track $index) {
+  <div class="col-md-4 mb-4" data-aos="fade-up">
+    <div
+      class="testimonial-card position-relative p-4 rounded-4 bg-white border mx-auto"
+      style="max-width: 480px"
+    >
+      <!-- Blur background -->
+      <div class="blur-bg position-absolute top-0 start-0 w-100 h-100 rounded-4"></div>
+
+      <!-- Quote icon -->
+      <div>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="40"
+          height="40"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class="text-danger opacity-25"
+        >
+          <path
+            d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+          ></path>
+          <path
+            d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+          ></path>
+        </svg>
+      </div>
+
+      <!-- Quote text -->
+      <p class="text-secondary fst-italic mb-2">"{{ testimonial.quote }}"</p>
+
+      <!-- Stars -->
+      <div class="d-flex gap-1 mb-4 stars">
+        @for (i of [1,2,3,4,5]; track $index) { @if (i <= testimonial.rating) {
+        <i class="bi bi-star-fill"></i>
+        } }
+      </div>
+
+      <!-- User -->
+      <div class="d-flex align-items-center gap-3">
+        <div class="position-relative">
+          <img
+            [src]="testimonial.image"
+            class="rounded-circle object-fit-cover ring"
+            alt="Emily Watson"
+            width="56"
+            height="56"
+          />
+          <div class="img-blur-bg position-absolute top-0 start-0 w-100 h-100 rounded-circle"></div>
+        </div>
+        <div>
+          <h5 class="mb-0 fw-semibold">{{ testimonial.name }}</h5>
+          <small class="text-muted">{{ testimonial.role }}</small>
+        </div>
+      </div>
+    </div>
+  </div>
+  }
+</div>

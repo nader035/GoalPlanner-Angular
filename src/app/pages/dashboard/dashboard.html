@@ -1,0 +1,46 @@
+<app-page-container>
+  <div class="title mt-4">
+    <h3>Dashboard</h3>
+    <p class="text-black-50">Welcome back! Here's your progress overview.</p>
+  </div>
+
+  <div class="row mt-4">
+    @for (key of dashboardData; track $index) {
+    <div class="col-md-3 mb-4">
+      <div class="custom-card shadow-lg position-relative overflow-hidden rounded-4 border-0">
+        <div class="card-gradient"></div>
+        <div class="card-body p-4">
+          <div class="d-flex justify-content-between align-items-start mb-4">
+            <div class="icon-wrapper d-flex align-items-center justify-content-center">
+              <i class="bi bi-check-circle"></i>
+            </div>
+            <button class="btn btn-link p-0 text-muted hover-dark" type="button">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="text-muted"
+              >
+                <circle cx="12" cy="12" r="1"></circle>
+                <circle cx="12" cy="5" r="1"></circle>
+                <circle cx="12" cy="19" r="1"></circle>
+              </svg>
+            </button>
+          </div>
+
+          <h6 class="text-secondary mb-1">{{ key.title }}</h6>
+          <div class="d-flex align-items-end gap-2">
+            <span class="text-muted small mb-1">{{ key.value }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    }
+  </div>
+</app-page-container>

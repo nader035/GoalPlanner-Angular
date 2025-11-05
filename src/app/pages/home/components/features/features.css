@@ -1,0 +1,42 @@
+.text-maroon {
+  color: #8b1538;
+}
+
+.feature-card {
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: all 0.4s ease;
+}
+
+.feature-card .glow-bg {
+  background: linear-gradient(135deg, #8b1538 0%, #ff6b9d 100%);
+  filter: blur(25px);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  z-index: -1;
+}
+
+.icon-box {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #8b1538, #b91c50);
+  box-shadow: 0 8px 20px rgba(139, 21, 56, 0.3);
+  transition: all 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px);
+}
+
+.feature-card:hover .glow-bg {
+  opacity: 0.5;
+}
+
+.feature-card:hover .icon-box {
+  transform: scale(1.1) rotate(5deg);
+}
+
+.feature-card:hover .learn-more {
+  opacity: 1;
+  transform: translateX(3px);
+  transition: all 0.3s ease;
+}
